@@ -384,6 +384,8 @@ set(SOURCE_FILES
         messages/Message.cpp
         messages/Message.hpp
         messages/MessageBuilder.cpp
+        singletons/MentionTts.cpp
+        singletons/MentionTts.hpp
         messages/MessageBuilder.hpp
         messages/MessageColor.cpp
         messages/MessageColor.hpp
