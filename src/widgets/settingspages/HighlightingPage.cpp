@@ -72,6 +72,11 @@ HighlightingPage::HighlightingPage()
             "Play highlight sound even when Chatterino is focused",
             getSettings()->highlightAlwaysPlaySound));
         layout.append(createCheckBox(
+            "Read mentions of my name out loud (text-to-speech, Windows)",
+            getSettings()->ttsReadMentions));
+        layout.append(createCheckBox("Say the sender's name before the message",
+                                     getSettings()->ttsReadSenderName));
+        layout.append(createCheckBox(
             "Flash taskbar only stops highlighting when Chatterino is focused",
             getSettings()->longAlerts));
     }
