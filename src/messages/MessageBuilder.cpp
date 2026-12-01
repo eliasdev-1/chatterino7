@@ -4,6 +4,8 @@
 
 #include "messages/MessageBuilder.hpp"
 
+#include "singletons/MentionTts.hpp"
+
 #include "Application.hpp"
 #include "common/LinkParser.hpp"
 #include "common/Literals.hpp"
@@ -2749,6 +2751,13 @@ HighlightAlert MessageBuilder::parseHighlights(Communi::TagsRef tags,
     if (highlightResult.showInMentions)
     {
         this->message().flags.set(MessageFlag::ShowInMentions);
+    }
+
+    if (channel != nullptr &&
+        this->message().loginName != currentUser->getUserName())
+    {
+        speakMentionIfNeeded(channel->getName(), this->message().loginName,
+                             originalMessage, currentUser->getUserName());
     }
 
     return {
