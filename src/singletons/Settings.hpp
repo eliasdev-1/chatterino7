@@ -637,6 +637,9 @@ public:
 
     BoolSetting highlightAlwaysPlaySound = {"/highlighting/alwaysPlaySound",
                                             false};
+    BoolSetting ttsReadMentions = {"/highlighting/ttsReadMentions", true};
+    BoolSetting ttsReadSenderName = {"/highlighting/ttsReadSenderName", true};
+    IntSetting ttsRate = {"/highlighting/ttsRate", 1};
 
     BoolSetting inlineWhispers = {"/whispers/enableInlineWhispers", true};
 
